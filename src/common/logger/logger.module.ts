@@ -23,7 +23,7 @@ import { Env } from 'src/config/env.schema';
                     singleLine: true,
                     colorize: true,
                     translateTime: 'SYS:HH:MM:ss.l',
-                    ignore: 'pid,hostname',
+                    ignore: 'pid,hostname,req,res,responseTime',
                     messageFormat: '{msg} {req.method} {req.url}',
                   },
                 }
